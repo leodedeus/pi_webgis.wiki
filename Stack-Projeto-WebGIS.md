@@ -13,7 +13,7 @@ Para que os dos publicados com o GEOSERVER sejam integrados em uma aplicação W
 A opção escolhida para esta aplicação é a **Leaflet**. A biblioteca para mapeamento **Leaflet** é um conjunto de funções e classes que permitem criar e manipular mapas interativos. Ela é a responsável por permitir executar ações de zoom e navegação no mapa, criar marcadores e pop-ups.
 A biblioteca Leaflet é conhecida no meio geográfico por ser leve, em relação ao custo computacional, e por ter uma grande comunidade de colaboração.
 ## Framework Web
-A proposta é que a aplicação webgis seja desenvolvida em Python, e dentre os frameworks disponíveis optou pelo Django. A escolha pelo Django se deve ao fato de ser um framework já consolidado e com uma ampla comunidade de apoio. Além disso o Django pois uma extensão chamada GeoDjango que oferece uma série de recursos que facilitam o trabalho com dados espaciais:
+A proposta é que a aplicação webgis seja desenvolvida em Python, e dentre os frameworks disponíveis optou pelo **Django**. A escolha pelo Django se deve ao fato de ser um framework já consolidado e com uma ampla comunidade de apoio. Além disso o Django pois uma extensão chamada **GeoDjango** que oferece uma série de recursos que facilitam o trabalho com dados espaciais:
 * modelo espacial, que prmite armazenar e manipular geometrias e rasters em um banco de dados geoespacial, como postgis;
 * api de consulta espacial, que permite realizar operações geoespaciais, como intersecção, distância, buffer, etc, utilizando código python;
 * interface de administração espacial, que permite visualizar e editar os dados usando um mapa interativo, baseado na biblioteca openlayers;
@@ -25,6 +25,6 @@ O Django em si, já traz consigo também:
 * interface de administração que permite gerenciar os dados da aplicação;
 * segurança integrada, que protege a aplicação contra ataques comuns na web.
 ## Front-End
-Para desenvolver o front-end da aplicação serão utilizados as linguagem de marcação HTML e CSS, e linguagem JavaScript.
+Para desenvolver o front-end da aplicação serão utilizados as linguagem de marcação **HTML** e **CSS**, e linguagem **JavaScript**.
 ## Versionamento
-Para versionamento será utilizado o Git e GitHub.
+Para versionamento será utilizado o **Git** e **GitHub**.
