@@ -5,6 +5,7 @@ Este wiki apresenta os componentes planejados para o desenvolvimento do projeto 
 A estrutura do projeto consiste em um banco de dados para armazenamento dos dados, um servidor de mapas para gerar geosserviços no padrão OGC (Open Geospatial Consortium), uma biblioteca de mapas JavaScript para mostrar os dados no mapa, um framework web para o desenvolvimento de todo o backend envolvido na aplicação, e linguagens de programação para a criação do frontend da aplicação.
 
 ## Stack do Projeto
+![Diagrama de Arquitetura](https://user-images.githubusercontent.com/109220406/267467075-54e1d4e7-668f-48c5-b95d-1d29276d231d.jpg)
 
 ### Banco de Dados
 
